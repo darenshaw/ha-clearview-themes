@@ -1,7 +1,8 @@
 # Clearview themes (calm, tinted, readable) - added 2026-12-15 by Claude.
 # Does NOT change the default theme. Pick one per user/device: Profile > Theme.
 #
-# Five tinted backgrounds (Cream, Pale Blue, Pale Green, Peach, Lilac) plus Calm Dark.
+# Nine tinted backgrounds (Cream, Pale Blue, Pale Green, Peach, Lilac, Rose, Aqua, Yellow, Grey)
+# plus Calm Dark.
 #  - "Clearview <Tint>"       : standard size (x1.1), soft dark-slate text, normal weight.
 #  - "Clearview <Tint> Large" : bigger text (x1.3), near-black text, heavier weight.
 # Why: tinted/off-white backgrounds cut glare (dyslexia style guides advise cream/pastel,

@@ -2,11 +2,11 @@
 
 Calm, colourful and readable themes for people who find standard dashboards hard work, including people with ADHD, autism, dyslexia or visual stress, low vision, or colour blindness. They are an alternative to plain black-and-white high-contrast themes.
 
-![Preview of all 12 themes](images/preview.png)
+![Preview of all 20 themes](images/preview.png)
 
 ## What's included
 
-Twelve themes: six backgrounds, each in two strengths.
+Twenty themes: ten backgrounds, each in two strengths.
 
 | Background | Standard | Large |
 |---|---|---|
@@ -15,6 +15,10 @@ Twelve themes: six backgrounds, each in two strengths.
 | Pale Green | `Clearview Pale Green` | `Clearview Pale Green Large` |
 | Peach | `Clearview Peach` | `Clearview Peach Large` |
 | Lilac | `Clearview Lilac` | `Clearview Lilac Large` |
+| Rose | `Clearview Rose` | `Clearview Rose Large` |
+| Aqua | `Clearview Aqua` | `Clearview Aqua Large` |
+| Yellow | `Clearview Yellow` | `Clearview Yellow Large` |
+| Grey | `Clearview Grey` | `Clearview Grey Large` |
 | Calm Dark (evening, light-sensitive) | `Clearview Calm Dark` | `Clearview Calm Dark Large` |
 
 - **Standard**: text at 110%, soft dark-slate text, normal weight. Calmer and less stark.
@@ -23,6 +27,7 @@ Twelve themes: six backgrounds, each in two strengths.
 ## Design choices, and why
 
 - **Tinted, not white.** Dyslexia style guides (for example the British Dyslexia Association's) advise cream or soft pastel backgrounds instead of bright white, to cut glare. Some autistic people and people with visual stress also say a particular tint makes text easier to read.
+- **The colours match common reading overlays.** Overlay sets used by opticians and schools (for example Intuitive Overlays and Crossbow) usually include rose, yellow, orange (peach), mint and lime green, aqua, blue, purple (lilac) and grey. Clearview has a soft version of each, plus cream.
 - **Your tint is personal.** The research on coloured overlays is mixed. Some studies found autistic children read faster with a chosen overlay (Ludlow, Wilkins and Heaton, 2006), but systematic reviews have not found strong evidence that one colour helps everyone. So there's no single best colour here. Try each one and keep the one that feels easiest.
 - **Strong contrast without glare.** Body text meets WCAG AAA (7:1) on every background. Secondary text meets AA (4.5:1). Icons and state colours are at least 3:1. The contrast is checked by the script that generates the themes.
 - **Colour-blind aware.** State colours are a muted blue, amber, bluish-green and vermillion, after the Okabe-Ito palette. "On" is amber and "Off" is grey, so state never depends on telling red from green. (The Spook integration also ships Red-Green and Blue-Yellow colour-blind themes.)

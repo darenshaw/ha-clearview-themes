@@ -14,6 +14,10 @@ tints = {
  "Pale Green": ("#DDEBDA","#EEF6EC","#C8DEC3","#B8CFB3"),
  "Peach":      ("#F5E1D2","#FBF0E7","#EDCDB6","#DDBFA8"),
  "Lilac":      ("#E7E1EF","#F3F0F8","#D6CCE3","#C8BED6"),
+ "Rose":       ("#F4DFE3","#FBEFF1","#EACBD2","#DBBAC2"),
+ "Aqua":       ("#D7EDEC","#ECF7F6","#C0E0DE","#AFD0CE"),
+ "Yellow":     ("#F6F0C4","#FBF8E2","#EBE2A6","#DAD198"),
+ "Grey":       ("#E4E4E2","#F2F2F0","#D2D2CF","#C3C3C0"),
 }
 light_pal = dict(accent="#285B74", active="#8F5A00", success="#2B7461", warning="#8F6200", error="#93391F", info="#285B74", off="#5F676E")
 dark = ("#22272B","#2C3237","#1B1F22","#3D454B")
