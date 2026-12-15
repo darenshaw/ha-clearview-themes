@@ -1,0 +1,15 @@
+# Clearview themes (calm, tinted, readable) - added 2026-12-15 by Claude.
+# Does NOT change the default theme. Pick one per user/device: Profile > Theme.
+#
+# Five tinted backgrounds (Cream, Pale Blue, Pale Green, Peach, Lilac) plus Calm Dark.
+#  - "Clearview <Tint>"       : standard size (x1.1), soft dark-slate text, normal weight.
+#  - "Clearview <Tint> Large" : bigger text (x1.3), near-black text, heavier weight.
+# Why: tinted/off-white backgrounds cut glare (dyslexia style guides advise cream/pastel,
+# not pure white); some autistic and visually-stressed readers prefer a particular tint, and
+# that preference is personal, so try each. Body text meets WCAG AAA (7:1) on every tint.
+# Colours are muted and colour-blind aware (blue / amber / bluish-green / vermillion,
+# after the Okabe-Ito palette), so "on" vs "off" never relies on red vs green alone.
+# Font: Atkinson Hyperlegible or Lexend if installed on the device, else Verdana/Tahoma.
+# To tweak: edit ha-font-size-scale, ha-font-weight-normal or the colours, then run
+# the "Reload themes" action (frontend.reload_themes). No restart needed.
+
