@@ -31,23 +31,66 @@ Twelve themes: six backgrounds, each in two strengths.
 
 ## Install
 
-### With HACS
-1. HACS → ⋮ → **Custom repositories** → add this repository's URL, type **Theme**.
-2. Find **Clearview Themes** in HACS and download it.
-3. Run the **Reload themes** action (`frontend.reload_themes`) or restart.
+This takes about 5 minutes, in 4 steps.
 
-### By hand
-1. Make sure `configuration.yaml` has:
-   ```yaml
-   frontend:
-     themes: !include_dir_merge_named themes
-   ```
-2. Copy `themes/clearview-themes.yaml` into your `config/themes/` folder.
-3. Run **Reload themes**.
+**Before you start:** installing changes nothing you can see. Your screens stay exactly as they are until **you** pick a Clearview theme in step 4. You can switch back at any time, and it only affects your own view.
 
-## Use
+You need [HACS](https://hacs.xyz) installed. If you don't have it, see **Install without HACS** below.
 
-Pick a theme per person and per device at **Profile → Theme**. This does not change anyone else's view. To set one for the whole house, use the `frontend.set_theme` action.
+### Step 1: Open Clearview in HACS
+
+Tap this button. It opens Home Assistant at the right page.
+
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=darenshaw&repository=ha-clearview-themes&category=theme)
+
+If Home Assistant asks "Add custom repository?", tap **Add**.
+
+### Step 2: Download
+
+Tap **Download** at the bottom right, then tap **Download** again to confirm.
+
+### Step 3: Load the themes
+
+Tap this button, then tap **Perform action**.
+
+[![Reload themes](https://my.home-assistant.io/badges/developer_call_service.svg)](https://my.home-assistant.io/redirect/developer_call_service/?service=frontend.reload_themes)
+
+Nothing visible happens. That's expected.
+
+### Step 4: Choose your theme
+
+Tap this button to open your profile.
+
+[![Open your profile](https://my.home-assistant.io/badges/profile.svg)](https://my.home-assistant.io/redirect/profile/)
+
+Under **Theme**, pick any name that starts with **Clearview**. The change happens straight away.
+
+**Not sure which one?** Start with **Clearview Cream**. Try the others over a few days, and keep the one that feels easiest to read. If the text looks small, choose the same colour with **Large** at the end.
+
+### How to go back
+
+Open your profile (the button in step 4). Under **Theme**, choose **Use default theme**. Everything goes back to how it was.
+
+### If you don't see the themes
+
+Your Home Assistant needs these lines in `configuration.yaml`. Most setups already have them.
+
+```yaml
+frontend:
+  themes: !include_dir_merge_named themes
+```
+
+If they're missing, add them, restart Home Assistant, and then do step 4 again.
+
+### Install without HACS
+
+1. Download [clearview-themes.yaml](themes/clearview-themes.yaml).
+2. Put it in the `themes` folder inside your Home Assistant `config` folder. If the folder doesn't exist, create it.
+3. Do steps 3 and 4 above.
+
+## Set it for someone else
+
+Each person picks their own theme, on each device, in their own profile. To set one theme for everybody, use the `frontend.set_theme` action.
 
 ## Adjusting
 
