@@ -2,6 +2,8 @@
 
 Calm, colourful and readable themes for people who find standard dashboards hard work, including people with ADHD, autism, dyslexia or visual stress, low vision, or colour blindness. They are an alternative to plain black-and-white high-contrast themes.
 
+This repository is the themes on their own, for people happy to edit YAML. For on-screen controls instead, see [Clearview UI](https://github.com/darenshaw/ha-clearview-integration).
+
 ![Preview of all 20 themes](images/preview.png)
 
 ## What's included
@@ -97,18 +99,36 @@ If they're missing, add them, restart Home Assistant, and then do step 4 again.
 
 Each person picks their own theme, on each device, in their own profile. To set one theme for everybody, use the `frontend.set_theme` action.
 
-## Adjusting
+## Changing the settings (YAML)
 
-Each theme is a list of plain settings you can edit:
+> **Prefer buttons and sliders?** [Clearview UI](https://github.com/darenshaw/ha-clearview-integration) is an add-on integration that lets you change the background, text size, weight, contrast and invert from Home Assistant's Settings screen, with no YAML.
 
-- `ha-font-size-scale` sets text size (1.0 = normal).
-- `ha-font-weight-normal` sets text weight (400 = regular, 500 = medium, 600 = semi-bold).
-- `primary-background-color` and `ha-card-background` set the tint.
-- `primary-text-color` sets the text colour.
+Each theme is a block of settings in `themes/clearview-themes.yaml`. To change one:
 
-Save, then run **Reload themes**. No restart is needed.
+1. Open the file. The **File editor** or **Studio Code Server** add-on works well.
+2. Find the theme by its name, for example `"Clearview Cream":`.
+3. Change the values you want (see the table below). Keep the quote marks.
+4. Save, then run **Reload themes**: Developer tools → Actions → `frontend.reload_themes` → Perform action. You don't need to restart.
 
-To change all the themes at once, edit the colours in `tools/generate.py` and run `python3 tools/generate.py` from the repository root. It rebuilds the theme file and reports any colour that falls below the contrast targets.
+| Setting | What it does | Example values |
+|---|---|---|
+| `ha-font-size-scale` | Text size | `"1.0"` normal, `"1.3"` 30% bigger, `"1.6"` 60% bigger |
+| `ha-font-weight-normal` | How bold normal text is | `"400"` regular, `"500"` medium, `"600"` bold |
+| `ha-font-weight-medium` / `ha-font-weight-bold` | Headings and labels | usually 100 and 200 above the normal weight |
+| `ha-tile-info-primary-font-size` | Tile card name size | `"17px"`, `"21px"` |
+| `primary-background-color` | Page background tint | `"#F3ECD7"` (cream) |
+| `ha-card-background` | Card colour | a slightly lighter shade of the page colour |
+| `primary-text-color` | Main text colour | `"#2E3338"` (soft), `"#161A1E"` (strong) |
+| `secondary-text-color` | Smaller, secondary text | `"#4E555B"` |
+| `ha-line-height-normal` | Space between lines | `"1.6"` |
+
+**Tip: keep your own version in a separate file.** Updates to Clearview, and Clearview UI if you use it, replace `clearview-themes.yaml`, so any edits in it would be lost. Instead, copy the whole block for the theme you like into a new file such as `themes/my-clearview.yaml`, change its name in quotes (for example `"Clearview Cream (Mum)":`), and edit it there. Then pick that name in your profile.
+
+**Check your colours stay readable.** Main text should have a contrast of at least 7:1 against the background. You can check any pair at [WebAIM's contrast checker](https://webaim.org/resources/contrastchecker/).
+
+### Changing every theme at once (advanced)
+
+The colours live in `tools/palette.py`. Edit them there, then run `python3 tools/generate.py` from the repository root. It rebuilds `themes/clearview-themes.yaml` and stops with a list of problems if any colour pair falls below the contrast targets.
 
 ## Sources
 
