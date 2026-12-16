@@ -4,7 +4,7 @@ Calm, colourful and readable themes for people who find standard dashboards hard
 
 This repository is the themes on their own, for people happy to edit YAML. For on-screen controls instead, see [Clearview UI](https://github.com/darenshaw/ha-clearview-integration).
 
-![Preview of all 20 themes](images/preview.png)
+![Preview of all 20 themes](https://raw.githubusercontent.com/darenshaw/ha-clearview-themes/main/images/preview.png)
 
 ## What's included
 
