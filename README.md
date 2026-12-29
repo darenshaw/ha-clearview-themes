@@ -122,7 +122,7 @@ Each theme is a block of settings in `themes/clearview-themes.yaml`. To change o
 | `secondary-text-color` | Smaller, secondary text | `"#4E555B"` |
 | `ha-line-height-normal` | Space between lines | `"1.6"` |
 
-**Tip: keep your own version in a separate file.** Updates to Clearview, and Clearview UI if you use it, replace `clearview-themes.yaml`, so any edits in it would be lost. Instead, copy the whole block for the theme you like into a new file such as `themes/my-clearview.yaml`, change its name in quotes (for example `"Clearview Cream (Mum)":`), and edit it there. Then pick that name in your profile.
+**Tip: keep your own version in a separate file.** Updates to Clearview replace `clearview-themes.yaml`, so any edits in it would be lost. (Clearview UI 1.1.3 and later leaves the file alone if you added it yourself, but it does overwrite a copy that it created.) Instead, copy the whole block for the theme you like into a new file such as `themes/my-clearview.yaml`, change its name in quotes (for example `"Clearview Cream (Mum)":`), and edit it there. Then pick that name in your profile.
 
 **Check your colours stay readable.** Main text should have a contrast of at least 7:1 against the background. You can check any pair at [WebAIM's contrast checker](https://webaim.org/resources/contrastchecker/).
 
