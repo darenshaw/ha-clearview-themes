@@ -46,11 +46,9 @@ You need [HACS](https://hacs.xyz) installed. If you don't have it, see **Install
 
 ### Step 1: Open Clearview in HACS
 
-Tap this button. It opens Home Assistant at the right page.
+Open HACS, search for **Clearview Themes** and tap it. Or tap this button to go straight there.
 
 [![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=darenshaw&repository=ha-clearview-themes&category=theme)
-
-If Home Assistant asks "Add custom repository?", tap **Add**.
 
 ### Step 2: Download
 
